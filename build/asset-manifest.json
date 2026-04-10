@@ -1,0 +1,11 @@
+{
+  "files": {
+    "main.js": "/static/js/main.c90335b4.js",
+    "static/media/axios.cjs": "/static/media/axios.133342feedd4ef08f79f.cjs",
+    "index.html": "/index.html",
+    "main.c90335b4.js.map": "/static/js/main.c90335b4.js.map"
+  },
+  "entrypoints": [
+    "static/js/main.c90335b4.js"
+  ]
+}
